@@ -138,3 +138,7 @@ li.reveal:nth-child(n+7){transition-delay:.48s}
 .legal ul{padding-left:22px}
 .legal .fecha{color:#566375;font-size:.9375rem;margin:0 0 32px}
 #campo-otro[hidden]{display:none !important}
+
+/* Evita desplazamiento horizontal causado por las animaciones 3D */
+html,body{overflow-x:hidden}
+@supports (overflow-x: clip){html,body{overflow-x:clip}}
