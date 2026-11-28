@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alain507.github.io/abogado/sitemap.xml
