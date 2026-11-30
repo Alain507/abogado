@@ -286,3 +286,29 @@ p{margin:0}
 .idioma a:hover{color:var(--blanco)}
 .idioma a[aria-current]{color:var(--dorado)}
 .nota-idioma{font-size:.9rem;color:var(--rojo);font-weight:500}
+
+/* ---------- Servicios agrupados por tipo de cliente ---------- */
+.areas{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.area{padding:44px 36px 36px;gap:18px}
+.area h3{font-size:1.65rem}
+.area > p{flex:0 0 auto}
+.servicios{list-style:none;margin:6px 0 8px;padding:0;display:flex;flex-direction:column;flex:1}
+.servicios li{position:relative;padding:11px 0 11px 22px;border-top:1px solid var(--linea);color:var(--texto);font-size:.97rem;transition:color .35s ease,border-color .35s ease}
+.servicios li:last-child{border-bottom:1px solid var(--linea)}
+.servicios li::before{content:"";position:absolute;left:0;top:19px;width:7px;height:7px;background:var(--rojo);transition:background .35s ease}
+.consultar{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:500;color:var(--negro);text-decoration:none;border-bottom:1px solid var(--negro);transition:color .3s ease,border-color .3s ease,gap .3s ease}
+.consultar:hover{gap:16px}
+/* Al pasar el cursor, la tarjeta se vuelve negra */
+.area:hover .servicios li{color:#D6D6D6;border-color:var(--linea-oscura)}
+.area:hover .servicios li::before{background:var(--dorado)}
+.area:hover .consultar{color:var(--dorado);border-color:var(--dorado)}
+/* Tarjeta destacada: Extranjeros y propiedades */
+.area.destacada{background:var(--negro)}
+.area.destacada::before{width:100%;background:var(--dorado)}
+.area.destacada h3{color:var(--blanco)}
+.area.destacada > p{color:#BDBDBD}
+.area.destacada .num{color:var(--dorado)}
+.area.destacada .servicios li{color:#E2E2E2;border-color:var(--linea-oscura)}
+.area.destacada .servicios li::before{background:var(--dorado)}
+.area.destacada .consultar{color:var(--dorado);border-color:var(--dorado)}
+.area.destacada:hover{background:#1A1A1A}
