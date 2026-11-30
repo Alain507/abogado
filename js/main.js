@@ -11,18 +11,22 @@ const inputOtro = document.getElementById("f-otro");
 
 // Muestra el campo "¿Qué tipo de asunto?" solo cuando se elige "Otro"
 selectArea?.addEventListener("change", () => {
-  const esOtro = selectArea.value === "Otro";
+  const esOtro = selectArea.value === selectArea.dataset.otro;
   campoOtro.hidden = !esOtro;
   inputOtro.required = esOtro;
   if (esOtro) inputOtro.focus();
 });
 
-document.getElementById("form-consulta")?.addEventListener("submit", (e) => {
+const formulario = document.getElementById("form-consulta");
+formulario?.addEventListener("submit", (e) => {
   e.preventDefault();
   const nombre = document.getElementById("f-nombre").value.trim();
-  const area = selectArea.value === "Otro" ? `Otro — ${inputOtro.value.trim()}` : selectArea.value;
+  const otro = selectArea.dataset.otro;
+  const area = selectArea.value === otro ? `${otro} — ${inputOtro.value.trim()}` : selectArea.value;
   const mensaje = document.getElementById("f-msg").value.trim();
-  const texto = `Hola, soy ${nombre}. Consulta sobre: ${area}. ${mensaje}`;
+  // El saludo viene del HTML para que funcione en español y en inglés
+  const texto = formulario.dataset.saludo
+    .replace("{nombre}", nombre).replace("{area}", area).replace("{mensaje}", mensaje);
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`, "_blank", "noopener");
 });
 

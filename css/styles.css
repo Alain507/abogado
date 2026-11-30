@@ -66,12 +66,13 @@ p{margin:0}
 .logo{display:flex;align-items:baseline;gap:2px;color:var(--blanco);text-decoration:none;font-family:var(--f-titulos);font-size:1.5rem;font-weight:500;letter-spacing:-.01em;min-height:44px;align-items:center}
 .logo .punto{color:var(--rojo-vivo)}
 .logo .sub{font-family:var(--f-texto);font-size:.7rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--dorado);margin-left:12px;padding-left:12px;border-left:1px solid #444}
-.menu{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px}
+.menu{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px}
+.menu-enlaces{display:flex;flex-wrap:wrap;align-items:center;gap:4px 26px}
 .menu a{color:#E8E8E8;text-decoration:none;font-size:.95rem;min-height:44px;display:inline-flex;align-items:center;position:relative}
 .menu a::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:var(--dorado);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
 .menu a:hover{color:var(--blanco)}
 .menu a:hover::after{transform:scaleX(1)}
-.menu .boton{min-height:42px;padding:0 20px;margin-left:6px}
+.menu .boton{min-height:42px;padding:0 20px}
 .menu .boton::after{display:none}
 
 /* ---------- Portada ---------- */
@@ -276,3 +277,12 @@ p{margin:0}
   *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
   .reveal{opacity:1 !important;transform:none !important}
 }
+
+/* ---------- Selector de idioma ---------- */
+.idioma{display:inline-flex;align-items:center;gap:2px;border:1px solid #444;padding:0 4px;min-height:42px}
+.idioma span{color:#666;font-size:.8rem}
+.menu .idioma a,.idioma a{min-width:40px;min-height:40px;justify-content:center;display:inline-flex;align-items:center;font-size:.82rem;font-weight:500;letter-spacing:.1em;color:#9A9A9A;text-decoration:none}
+.menu .idioma a::after{display:none}
+.idioma a:hover{color:var(--blanco)}
+.idioma a[aria-current]{color:var(--dorado)}
+.nota-idioma{font-size:.9rem;color:var(--rojo);font-weight:500}
