@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Roboto:wght@300;400;500;700&display=swap">
-  <link rel="stylesheet" href="../css/styles.css?v=20261205">
+  <link rel="stylesheet" href="../css/styles.css?v=20261205b">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -123,45 +123,39 @@
     <div class="cabecera reveal">
       <span class="etiqueta">Áreas de práctica</span>
       <h2>Servicios legales</h2>
-      <p>Tres áreas, según quién usted es y lo que necesita resolver en Chiriquí.</p>
+      <p>Tres áreas de trabajo para resolver lo que necesita en Chiriquí. Elija la suya y escríbame por WhatsApp.</p>
     </div>
-    <div class="areas">
-      <article class="area reveal destacada">
-        <span class="num">01</span>
-        <h3>Extranjeros y propiedades</h3>
-        <p>Para quienes eligen vivir, invertir o trabajar en Boquete.</p>
-        <ul class="servicios">
+    <div class="practicas">
+      <article class="practica reveal destacada">
+        <div class="practica-cab"><span class="num">01</span><h3>Migración y trabajo</h3></div>
+        <p>Para jubilados, inversionistas y extranjeros que trabajan en Panamá.</p>
+        <ul>
+          <li>Visa de pensionado y visa de Países Amigos</li>
           <li>Residencias y visas ante Migración</li>
           <li>Permisos de trabajo ante MITRADEL</li>
+          <li>Poderes especiales ante el Servicio Nacional de Migración</li>
+        </ul>
+        <a class="consultar" href="https://wa.me/50761032102?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%3A%20Migraci%C3%B3n%20y%20trabajo." target="_blank" rel="noopener" aria-label="Consultar sobre Migración y trabajo por WhatsApp">Consultar <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="practica reveal">
+        <div class="practica-cab"><span class="num">02</span><h3>Propiedades</h3></div>
+        <p>Para comprar, vender o regularizar un inmueble con seguridad.</p>
+        <ul>
           <li>Compra, venta y alquiler de propiedades</li>
-          <li>Segregación de fincas y venta de cuotas partes</li>
+          <li>Segregación y desglose de fincas</li>
+          <li>Venta de cuotas partes entre copropietarios y herederos</li>
         </ul>
-        <a class="consultar" href="https://wa.me/50761032102?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%3A%20Extranjeros%20y%20propiedades." target="_blank" rel="noopener" aria-label="Consultar sobre Extranjeros y propiedades por WhatsApp">Consultar <span aria-hidden="true">→</span></a>
+        <a class="consultar" href="https://wa.me/50761032102?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%3A%20Propiedades." target="_blank" rel="noopener" aria-label="Consultar sobre Propiedades por WhatsApp">Consultar <span aria-hidden="true">→</span></a>
       </article>
-      <article class="area reveal">
-        <span class="num">02</span>
-        <h3>Negocios y tecnología</h3>
-        <p>Para empresas y emprendedores que necesitan orden legal y seguridad digital.</p>
-        <ul class="servicios">
+      <article class="practica reveal">
+        <div class="practica-cab"><span class="num">03</span><h3>Derecho civil</h3></div>
+        <p>Para cerrar acuerdos y proteger sus intereses por escrito.</p>
+        <ul>
           <li>Redacción y revisión de contratos</li>
-          <li>Poderes y servicios profesionales</li>
-          <li>Protección de datos personales (Ley 81 de 2019)</li>
-          <li>Ciberseguridad y evidencia digital</li>
-          <li>Blockchain y Web3</li>
+          <li>Contratos de arrendamiento</li>
+          <li>Poderes generales y especiales</li>
         </ul>
-        <a class="consultar" href="https://wa.me/50761032102?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%3A%20Negocios%20y%20tecnolog%C3%ADa." target="_blank" rel="noopener" aria-label="Consultar sobre Negocios y tecnología por WhatsApp">Consultar <span aria-hidden="true">→</span></a>
-      </article>
-      <article class="area reveal">
-        <span class="num">03</span>
-        <h3>Personas y familias</h3>
-        <p>Para resolver los asuntos que más pesan en la vida diaria.</p>
-        <ul class="servicios">
-          <li>Pensión alimenticia</li>
-          <li>Reglamentación de visitas</li>
-          <li>Audiencias de tránsito</li>
-          <li>Mediación en Casa de Paz</li>
-        </ul>
-        <a class="consultar" href="https://wa.me/50761032102?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%3A%20Personas%20y%20familias." target="_blank" rel="noopener" aria-label="Consultar sobre Personas y familias por WhatsApp">Consultar <span aria-hidden="true">→</span></a>
+        <a class="consultar" href="https://wa.me/50761032102?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20sobre%3A%20Derecho%20civil." target="_blank" rel="noopener" aria-label="Consultar sobre Derecho civil por WhatsApp">Consultar <span aria-hidden="true">→</span></a>
       </article>
     </div>
   </div>
@@ -326,23 +320,21 @@
         <label for="f-area">Tipo de asunto</label>
         <select id="f-area" name="area" required data-otro="Otro">
               <option value="" disabled selected>Seleccione una opción</option>
-              <optgroup label="Extranjeros y propiedades">
-                <option value="Residencia o visa">Residencia o visa</option>
-                <option value="Permiso de trabajo">Permiso de trabajo</option>
-                <option value="Compra, venta o alquiler de propiedad">Compra, venta o alquiler de propiedad</option>
-                <option value="Segregación o desglose de propiedad">Segregación o desglose de propiedad</option>
-                <option value="Venta de cuotas partes">Venta de cuotas partes</option>
+              <optgroup label="Migración y trabajo">
+                <option value="Visa de pensionado o Países Amigos">Visa de pensionado o Países Amigos</option>
+                <option value="Residencias y visas ante Migración">Residencias y visas ante Migración</option>
+                <option value="Permisos de trabajo ante MITRADEL">Permisos de trabajo ante MITRADEL</option>
+                <option value="Poderes especiales ante el Servicio Nacional de Migración">Poderes especiales ante el Servicio Nacional de Migración</option>
               </optgroup>
-              <optgroup label="Negocios y tecnología">
-                <option value="Contratos y poderes">Contratos y poderes</option>
-                <option value="Protección de datos (Ley 81)">Protección de datos (Ley 81)</option>
-                <option value="Ciberseguridad o evidencia digital">Ciberseguridad o evidencia digital</option>
+              <optgroup label="Propiedades">
+                <option value="Compra, venta y alquiler de propiedades">Compra, venta y alquiler de propiedades</option>
+                <option value="Segregación y desglose de fincas">Segregación y desglose de fincas</option>
+                <option value="Venta de cuotas partes entre copropietarios y herederos">Venta de cuotas partes entre copropietarios y herederos</option>
               </optgroup>
-              <optgroup label="Personas y familias">
-                <option value="Pensión alimenticia">Pensión alimenticia</option>
-                <option value="Reglamentación de visitas">Reglamentación de visitas</option>
-                <option value="Audiencia de tránsito">Audiencia de tránsito</option>
-                <option value="Mediación (Casa de Paz)">Mediación (Casa de Paz)</option>
+              <optgroup label="Derecho civil">
+                <option value="Redacción y revisión de contratos">Redacción y revisión de contratos</option>
+                <option value="Contratos de arrendamiento">Contratos de arrendamiento</option>
+                <option value="Poderes generales y especiales">Poderes generales y especiales</option>
               </optgroup>
               <option value="Otro">Otro</option>
         </select>
@@ -402,6 +394,6 @@
   <span class="wa-texto">Consulta por WhatsApp</span>
 </a>
 
-<script src="../js/main.js?v=20261205"></script>
+<script src="../js/main.js?v=20261205b"></script>
 </body>
 </html>

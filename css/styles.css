@@ -384,3 +384,28 @@ p{margin:0}
 .puente .boton{justify-self:start}
 @media (max-width:860px){.puente{grid-template-columns:1fr;padding:32px}}
 @media (max-width:640px){.barra-superior .datos{display:none}}
+
+/* ---------- Servicios legales: seis áreas ---------- */
+.practicas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media (max-width:980px){.practicas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.practicas{grid-template-columns:1fr}}
+.practica{position:relative;display:flex;flex-direction:column;gap:14px;padding:32px 30px 28px;background:var(--blanco);border:1px solid var(--linea);transition:border-color .3s ease,transform .3s ease,box-shadow .3s ease}
+.practica::before{content:"";position:absolute;left:0;top:0;height:3px;width:56px;background:var(--rojo);transition:width .45s ease}
+.practica:hover{border-color:var(--negro);transform:translateY(-4px);box-shadow:0 24px 48px -24px rgba(13,13,13,.35)}
+.practica:hover::before{width:100%}
+.practica-cab{display:flex;align-items:baseline;gap:14px}
+.practica .num{font-family:var(--f-titulos);font-size:.85rem;font-weight:500;color:var(--rojo);letter-spacing:.1em}
+.practica h3{font-size:1.4rem;font-weight:400;letter-spacing:-.01em;color:var(--negro)}
+.practica > p{color:var(--gris);font-size:.95rem}
+.practica ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;flex:1}
+.practica li{position:relative;padding-left:18px;font-size:.95rem;color:var(--texto);line-height:1.45}
+.practica li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;background:var(--rojo)}
+.practica .consultar{margin-top:8px}
+.practica.destacada{background:var(--negro);border-color:var(--negro)}
+.practica.destacada::before{width:100%;background:var(--dorado)}
+.practica.destacada h3{color:var(--blanco)}
+.practica.destacada .num{color:var(--dorado)}
+.practica.destacada > p{color:#BDBDBD}
+.practica.destacada li{color:#E2E2E2}
+.practica.destacada li::before{background:var(--dorado)}
+.practica.destacada .consultar{color:var(--dorado);border-color:var(--dorado)}
