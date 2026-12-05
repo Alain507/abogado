@@ -386,8 +386,8 @@ p{margin:0}
 @media (max-width:640px){.barra-superior .datos{display:none}}
 
 /* ---------- Servicios legales: seis áreas ---------- */
-.practicas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-@media (max-width:980px){.practicas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.practicas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+
 @media (max-width:640px){.practicas{grid-template-columns:1fr}}
 .practica{position:relative;display:flex;flex-direction:column;gap:14px;padding:32px 30px 28px;background:var(--blanco);border:1px solid var(--linea);transition:border-color .3s ease,transform .3s ease,box-shadow .3s ease}
 .practica::before{content:"";position:absolute;left:0;top:0;height:3px;width:56px;background:var(--rojo);transition:width .45s ease}
