@@ -386,7 +386,8 @@ p{margin:0}
 @media (max-width:640px){.barra-superior .datos{display:none}}
 
 /* ---------- Servicios legales: seis áreas ---------- */
-.practicas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.practicas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media (max-width:1100px){.practicas{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 @media (max-width:640px){.practicas{grid-template-columns:1fr}}
 .practica{position:relative;display:flex;flex-direction:column;gap:14px;padding:32px 30px 28px;background:var(--blanco);border:1px solid var(--linea);transition:border-color .3s ease,transform .3s ease,box-shadow .3s ease}
@@ -409,3 +410,6 @@ p{margin:0}
 .practica.destacada li{color:#E2E2E2}
 .practica.destacada li::before{background:var(--dorado)}
 .practica.destacada .consultar{color:var(--dorado);border-color:var(--dorado)}
+
+/* Cuatro áreas en una fila: tarjetas más compactas */
+@media (min-width:1101px){.practica{padding:28px 22px 24px}.practica h3{font-size:1.2rem}.practica li,.practica > p{font-size:.9rem}.practica-cab{flex-direction:column;gap:6px}}
