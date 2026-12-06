@@ -423,3 +423,10 @@ p{margin:0}
 .titulo h3{font-size:1.12rem;font-weight:400;color:var(--negro);line-height:1.3}
 .titulo p{color:var(--gris);font-size:.93rem;flex:1}
 .titulo .meta{font-size:.85rem;color:var(--dorado-oscuro);font-weight:500}
+
+/* ---------- Logotipo: ALAIN A. GUERRA ---------- */
+.logo-nombre{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:600;font-size:1.35rem;letter-spacing:.1em;text-transform:uppercase;color:var(--blanco);line-height:1;white-space:nowrap}
+.logo .sub{align-self:center}
+@media (max-width:420px){.logo-nombre{font-size:1.2rem;letter-spacing:.1em}}
+/* Menú más compacto para que logo y enlaces quepan en una fila */
+@media (min-width:1240px){.encabezado .contenedor{flex-wrap:nowrap;gap:12px 24px}.menu{flex-wrap:nowrap;gap:8px 14px}.menu-enlaces{flex-wrap:nowrap;gap:4px 16px}.menu a{font-size:.9rem;white-space:nowrap}.logo .sub{margin-left:10px;padding-left:10px}.menu .boton{padding:0 16px;white-space:nowrap}}
